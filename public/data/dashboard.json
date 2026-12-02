@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-01T08:29:04.840023Z",
+  "last_updated_utc": "2026-12-02T15:03:34.373662Z",
   "risk_state": {
     "score": 61,
     "label": "Caution",
@@ -42,9 +42,9 @@
       },
       {
         "name": "US HY OAS",
-        "value": 3.68,
-        "delta": -0.09,
-        "z": 2.9763,
+        "value": 3.6,
+        "delta": -0.08,
+        "z": 2.6163,
         "signal": "red",
         "source": "fred",
         "id": "BAMLH0A0HYM2"
@@ -61,8 +61,8 @@
       {
         "name": "Fed Funds",
         "value": 3.88,
-        "delta": 0.13,
-        "z": 1.0315,
+        "delta": 0.0,
+        "z": 1.032,
         "signal": "amber",
         "source": "fred",
         "id": "FEDFUNDS"
@@ -225,9 +225,9 @@
           "items": [
             {
               "name": "US HY OAS",
-              "value": 3.68,
-              "delta": -0.09,
-              "z": 2.9763,
+              "value": 3.6,
+              "delta": -0.08,
+              "z": 2.6163,
               "signal": "red",
               "source": "fred",
               "id": "BAMLH0A0HYM2"
@@ -414,8 +414,8 @@
             {
               "name": "Fed Funds",
               "value": 3.88,
-              "delta": 0.13,
-              "z": 1.0315,
+              "delta": 0.0,
+              "z": 1.032,
               "signal": "amber",
               "source": "fred",
               "id": "FEDFUNDS"
