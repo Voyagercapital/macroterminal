@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-09T03:39:48.608048Z",
+  "last_updated_utc": "2026-12-10T07:32:58.588554Z",
   "risk_state": {
     "score": 61,
     "label": "Caution",
@@ -42,9 +42,9 @@
       },
       {
         "name": "US HY OAS",
-        "value": 3.63,
-        "delta": 0.08,
-        "z": 2.5534,
+        "value": 3.6,
+        "delta": -0.03,
+        "z": 2.405,
         "signal": "red",
         "source": "fred",
         "id": "BAMLH0A0HYM2"
@@ -225,9 +225,9 @@
           "items": [
             {
               "name": "US HY OAS",
-              "value": 3.63,
-              "delta": 0.08,
-              "z": 2.5534,
+              "value": 3.6,
+              "delta": -0.03,
+              "z": 2.405,
               "signal": "red",
               "source": "fred",
               "id": "BAMLH0A0HYM2"
