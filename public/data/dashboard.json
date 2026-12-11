@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-10T07:32:58.588554Z",
+  "last_updated_utc": "2026-12-11T09:08:00.706280Z",
   "risk_state": {
     "score": 61,
     "label": "Caution",
@@ -33,18 +33,18 @@
       },
       {
         "name": "US CPI",
-        "value": 337.476,
-        "delta": 1.178,
-        "z": 2.2844,
+        "value": 337.196,
+        "delta": -0.28,
+        "z": 2.2481,
         "signal": "red",
         "source": "fred",
         "id": "CPIAUCSL"
       },
       {
         "name": "US HY OAS",
-        "value": 3.6,
-        "delta": -0.03,
-        "z": 2.405,
+        "value": 3.65,
+        "delta": 0.05,
+        "z": 2.5418,
         "signal": "red",
         "source": "fred",
         "id": "BAMLH0A0HYM2"
@@ -69,9 +69,9 @@
       },
       {
         "name": "Global EPU",
-        "value": 241.6905,
-        "delta": -41.025,
-        "z": 0.719,
+        "value": 308.1449,
+        "delta": 21.5118,
+        "z": 1.4131,
         "signal": "amber",
         "source": "fred",
         "id": "GEPUCURRENT"
@@ -225,9 +225,9 @@
           "items": [
             {
               "name": "US HY OAS",
-              "value": 3.6,
-              "delta": -0.03,
-              "z": 2.405,
+              "value": 3.65,
+              "delta": 0.05,
+              "z": 2.5418,
               "signal": "red",
               "source": "fred",
               "id": "BAMLH0A0HYM2"
@@ -239,9 +239,9 @@
           "items": [
             {
               "name": "Global EPU",
-              "value": 241.6905,
-              "delta": -41.025,
-              "z": 0.719,
+              "value": 308.1449,
+              "delta": 21.5118,
+              "z": 1.4131,
               "signal": "amber",
               "source": "fred",
               "id": "GEPUCURRENT"
@@ -385,9 +385,9 @@
           "items": [
             {
               "name": "Initial Claims",
-              "value": 181000.0,
-              "delta": -10000.0,
-              "z": -2.7114,
+              "value": 193000.0,
+              "delta": 12000.0,
+              "z": -1.8228,
               "signal": "green",
               "source": "fred",
               "id": "ICSA"
@@ -399,9 +399,9 @@
           "items": [
             {
               "name": "US CPI",
-              "value": 337.476,
-              "delta": 1.178,
-              "z": 2.2844,
+              "value": 337.196,
+              "delta": -0.28,
+              "z": 2.2481,
               "signal": "red",
               "source": "fred",
               "id": "CPIAUCSL"
