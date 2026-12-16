@@ -1,23 +1,14 @@
 {
-  "last_updated_utc": "2026-12-15T13:51:20.726545Z",
+  "last_updated_utc": "2026-12-16T08:28:24.323026Z",
   "risk_state": {
-    "score": 61,
+    "score": 60,
     "label": "Caution",
     "drivers": [
       {
-        "name": "CZ 10Y Gov Yield",
-        "value": 5.3725,
-        "delta": 0.1281,
-        "z": 1.5904,
-        "signal": "red",
-        "source": "fred",
-        "id": "IRLTLT01CZM156N"
-      },
-      {
         "name": "JP 10Y Gov Yield",
-        "value": 2.755,
-        "delta": -0.295,
-        "z": 2.7449,
+        "value": 2.64,
+        "delta": -0.115,
+        "z": 2.5487,
         "signal": "red",
         "source": "fred",
         "id": "IRLTLT01JPM156N"
@@ -42,21 +33,30 @@
       },
       {
         "name": "US HY OAS",
-        "value": 3.8,
-        "delta": 0.04,
-        "z": 2.9501,
+        "value": 3.85,
+        "delta": 0.05,
+        "z": 3.0518,
         "signal": "red",
         "source": "fred",
         "id": "BAMLH0A0HYM2"
       },
       {
         "name": "AU 10Y Gov Yield",
-        "value": 5.265,
-        "delta": -0.018,
-        "z": 1.0169,
+        "value": 4.993,
+        "delta": -0.272,
+        "z": 0.838,
         "signal": "amber",
         "source": "fred",
         "id": "IRLTLT01AUM156N"
+      },
+      {
+        "name": "CZ 10Y Gov Yield",
+        "value": 5.2424,
+        "delta": -0.1301,
+        "z": 1.4955,
+        "signal": "amber",
+        "source": "fred",
+        "id": "IRLTLT01CZM156N"
       },
       {
         "name": "Fed Funds",
@@ -93,9 +93,9 @@
           "items": [
             {
               "name": "AU 10Y Gov Yield",
-              "value": 5.265,
-              "delta": -0.018,
-              "z": 1.0169,
+              "value": 4.993,
+              "delta": -0.272,
+              "z": 0.838,
               "signal": "amber",
               "source": "fred",
               "id": "IRLTLT01AUM156N"
@@ -143,27 +143,27 @@
           "items": [
             {
               "name": "PL 10Y Gov Yield",
-              "value": 6.32,
-              "delta": 0.09,
-              "z": 1.1859,
+              "value": 6.18,
+              "delta": -0.14,
+              "z": 1.0924,
               "signal": "amber",
               "source": "fred",
               "id": "IRLTLT01PLM156N"
             },
             {
               "name": "CZ 10Y Gov Yield",
-              "value": 5.3725,
-              "delta": 0.1281,
-              "z": 1.5904,
-              "signal": "red",
+              "value": 5.2424,
+              "delta": -0.1301,
+              "z": 1.4955,
+              "signal": "amber",
               "source": "fred",
               "id": "IRLTLT01CZM156N"
             },
             {
               "name": "HU 10Y Gov Yield",
-              "value": 5.57,
-              "delta": -0.12,
-              "z": -0.0581,
+              "value": 5.44,
+              "delta": -0.13,
+              "z": -0.1132,
               "signal": "neutral",
               "source": "fred",
               "id": "IRLTLT01HUM156N"
@@ -225,9 +225,9 @@
           "items": [
             {
               "name": "US HY OAS",
-              "value": 3.8,
-              "delta": 0.04,
-              "z": 2.9501,
+              "value": 3.85,
+              "delta": 0.05,
+              "z": 3.0518,
               "signal": "red",
               "source": "fred",
               "id": "BAMLH0A0HYM2"
@@ -264,9 +264,9 @@
           "items": [
             {
               "name": "IN 10Y Gov Yield",
-              "value": 7.38,
-              "delta": 0.32,
-              "z": 0.1502,
+              "value": 7.28,
+              "delta": -0.11,
+              "z": 0.0154,
               "signal": "neutral",
               "source": "fred",
               "id": "INDIRLTLT01STM"
@@ -289,9 +289,9 @@
           "items": [
             {
               "name": "JP 10Y Gov Yield",
-              "value": 2.755,
-              "delta": -0.295,
-              "z": 2.7449,
+              "value": 2.64,
+              "delta": -0.115,
+              "z": 2.5487,
               "signal": "red",
               "source": "fred",
               "id": "IRLTLT01JPM156N"
