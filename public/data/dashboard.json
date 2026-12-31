@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-30T23:42:37.256574Z",
+  "last_updated_utc": "2026-12-31T23:28:06.597906Z",
   "risk_state": {
     "score": 60,
     "label": "Caution",
@@ -33,9 +33,9 @@
       },
       {
         "name": "US HY OAS",
-        "value": 3.51,
-        "delta": -0.01,
-        "z": 1.6264,
+        "value": 3.56,
+        "delta": 0.05,
+        "z": 1.7621,
         "signal": "red",
         "source": "fred",
         "id": "BAMLH0A0HYM2"
@@ -225,9 +225,9 @@
           "items": [
             {
               "name": "US HY OAS",
-              "value": 3.51,
-              "delta": -0.01,
-              "z": 1.6264,
+              "value": 3.56,
+              "delta": 0.05,
+              "z": 1.7621,
               "signal": "red",
               "source": "fred",
               "id": "BAMLH0A0HYM2"
@@ -385,9 +385,9 @@
           "items": [
             {
               "name": "Initial Claims",
-              "value": 181000.0,
-              "delta": 0.0,
-              "z": -2.6007,
+              "value": 188000.0,
+              "delta": 6000.0,
+              "z": -2.0846,
               "signal": "green",
               "source": "fred",
               "id": "ICSA"
